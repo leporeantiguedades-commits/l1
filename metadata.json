@@ -1,0 +1,6 @@
+{
+  "name": "Lepore Antigüedades",
+  "description": "Compra y tasación de antigüedades, platería, muebles de época, iluminación, pinturas y esculturas en San Telmo, Buenos Aires. Pago 100% efectivo y fletes sin cargo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f9f9f7;
+  --color-surface-ivory: #FBFBF9;
+  --color-surface-cream: #F4F2EC;
+  --color-surface-bright: #f9f9f7;
+  --color-surface-dim: #dadad8;
+  --color-surface-variant: #e2e3e1;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f4f2;
+  --color-surface-container: #eeeeec;
+  --color-surface-container-high: #e8e8e6;
+  --color-surface-container-highest: #e2e3e1;
+
+  --color-background: #f9f9f7;
+  --color-on-background: #1a1c1b;
+  --color-on-surface: #1a1c1b;
+  --color-on-surface-variant: #44474d;
+  --color-outline: #75777e;
+  --color-outline-variant: #c5c6cd;
+
+  --color-navy-deep: #060E1A;
+  --color-navy-surface: #132238;
+  --color-primary-container: #0d1c32;
+  --color-on-primary-container: #9aa7bf;
+
+  --color-antique-gold-dark: #9E7D47;
+  --color-antique-gold-light: #EBDBC3;
+  --color-border-brass-subtle: #E5DCCF;
+
+  --color-secondary: #725b38;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fedeb2;
+  --color-on-secondary-container: #5c4727;
+  --color-secondary-fixed: #fedeb2;
+  --color-on-secondary-fixed: #281800;
+
+  --color-whatsapp-bright: #19A84F;
+  --color-whatsapp-accent: #25D366;
+  --color-whatsapp-deep: #128C7E;
+
+  --color-tertiary-container: #00210a;
+  --color-tertiary-fixed: #6ffe94;
+  --color-on-tertiary-container: #006d30;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    line-height: 1;
+    user-select: none;
+  }
+}
