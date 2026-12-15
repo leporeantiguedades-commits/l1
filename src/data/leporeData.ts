@@ -1,7 +1,11 @@
+import leporeLogoImg from '../assets/images/lepore_logo.png';
 import comodaFrancesaImg from '../assets/images/comoda_francesa_1796409005812.jpg';
 import plateriaAntiguaImg from '../assets/images/plateria_antigua_1796409005472.jpg';
 import aranaMuranoImg from '../assets/images/arana_murano_1796409006415.jpg';
 import ceramicaArtDecoImg from '../assets/images/ceramica_art_deco_1796409006954.jpg';
+import pinturasOleoImg from '../assets/images/pinturas_oleo.jpg';
+import esculturasJoyasImg from '../assets/images/esculturas_joyas.jpg';
+import sanTelmoMapaImg from '../assets/images/san_telmo_mapa.png';
 
 export const WHATSAPP_PHONE = '5491144905810';
 export const WHATSAPP_DISPLAY = '+54 9 11 4490-5810';
@@ -12,17 +16,14 @@ export const GOOGLE_MAPS_URL =
   'https://maps.google.com/?q=Defensa+1082+San+Telmo+Buenos+Aires';
 
 export const IMAGES = {
-  logo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCj2E2YtR6JXPALgL98ExbU59slItf89B4dicgkhxoEFuwJCvHXBh3Jgq6MAClnjB_Q7V5geXOh7aFnJ1YGx90zsNd9ENDHj1CO2tvXnvanWvfa_HqoyK-Y8Bw0_shBGOzmUK-PcxuUUwc2iT_BtPVrmUkZzjxZP0OlHOq4M9UpPtsYcy-6w__8pguY2zBDJadClbg53GbKAYd5TTTlIBOlKVi64BwQv4ho4ybjQxLDUfPz3rG3S7SKMA',
+  logo: leporeLogoImg,
   comodaFrancesa: comodaFrancesaImg,
   plateriaJarra: plateriaAntiguaImg,
   aranaMurano: aranaMuranoImg,
   ceramicaArtDeco: ceramicaArtDecoImg,
-  pinturas:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuDUbjSRhUQJjKpfb7nbAiIINyvqHt-n9tLKNrXqFCp0odReGAwTqDwEjJPYVGWcP8gFk4mJVfcjLgElQF5sdKQ0hw8xETjYFquEvKsFJwzpl9fTsbRFfk8SAOXvdXzJztTd1t4iWK1g7BtbJKXUzRp4fmOfZ-dYGzghRdVdySVxvVviH6VOndPWSZvvlsISaNBorz3wLblDfI2cMepFG1CBS5EvCc381jJ3oKc__1-i',
-  esculturasJoyas:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuDjYcvtgkUt0ybW-MvDx7qjhzPdCP9k-ZUHXRiX9VKIG9odvHhptsrrCAhiHw_x_PWPJpdiVnHPi1RBDWRz5R2E0vSM7ydZ3pOtzpl1sM2LiETUuNz95o18ijoqP4L9CVcIrvcoQZlPbQAUHUmXHMffmR3QejGUaKteJ0NK_EmkEoPF5OwwV6V60RE2phxaWgFsVIWTx53TjX_QgpS6NTbGy7n-toGe7dQIPsdd8AjD',
-  sanTelmoShowroom:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuCQy9BPrb8XYjLolKagE0I3A-n3OZsuC-gILPBDLiMrjWyndZjy4D-7sTaBWJgZVXRP0XCFKKbLww6gtLJ7tmqPugoyBPj3SojsVgDxRWfkPys7_l6Sia7DKx2UKw1AYMzo4mPh2_1vlOKssCZeKTchVYnOujkSCurLEX1GbHUU5DKPb64_OgLY6ZwcXByFAmZ9NcDutbVLTrD24a2F8_ZFVNqfM5HyPmvAtQpjGp0e',
+  pinturas: pinturasOleoImg,
+  esculturasJoyas: esculturasJoyasImg,
+  sanTelmoShowroom: sanTelmoMapaImg,
 };
 
 export function buildWhatsAppUrl(message: string): string {
