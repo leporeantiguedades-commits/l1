@@ -1,4 +1,3 @@
-import leporeLogoImg from '../assets/images/lepore_logo.png';
 import comodaFrancesaImg from '../assets/images/comoda_francesa_1796409005812.jpg';
 import plateriaAntiguaImg from '../assets/images/plateria_antigua_1796409005472.jpg';
 import aranaMuranoImg from '../assets/images/arana_murano_1796409006415.jpg';
@@ -16,7 +15,7 @@ export const GOOGLE_MAPS_URL =
   'https://maps.google.com/?q=Defensa+1082+San+Telmo+Buenos+Aires';
 
 export const IMAGES = {
-  logo: leporeLogoImg,
+  logo: `${import.meta.env.BASE_URL}assets/aistudio/Lepore_LOGO_TRANSPARENTE_3de2fb0c.png`,
   comodaFrancesa: comodaFrancesaImg,
   plateriaJarra: plateriaAntiguaImg,
   aranaMurano: aranaMuranoImg,
